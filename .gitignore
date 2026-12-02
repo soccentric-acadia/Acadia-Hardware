@@ -1,0 +1,32 @@
+# Build / generated artifacts
+build/
+bin/
+lib/
+*.o
+*.a
+*.so
+*.elf
+*.hex
+*.bin
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+
+# .claude validation lib must stay tracked despite the generic lib/ rule
+!.claude/lib/
+!.claude/lib/*
+
+# Per-task working artifacts.
+Plan.md
+Task.md
