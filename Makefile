@@ -2,12 +2,19 @@
 #
 # This repository ships hardware data (pin-map) and validation tools; there is
 # no build. The Makefile exposes the fleet-standard `version` target (CONV-004)
-# so the parent repo's `make versions` / `make release` cover all ten leaves.
+# so the parent repo's `make versions` / `make release` cover all ten leaves,
+# plus no-op `build` and `clean` targets for fleet-wide automation.
 
-.PHONY: version help
+.PHONY: version build clean help
 
 version: ## Print the project version (CONV-004)
 	@echo "$$(cat VERSION)"
+
+build: ## No-op: this repository has no build step
+	@echo "Acadia-Hardware: nothing to build (this repository has no build step)."
+
+clean: ## No-op: this repository has no build artifacts
+	@echo "Acadia-Hardware: nothing to clean (this repository has no build step)."
 
 help: ## Show this help
 	@printf '\n  \033[1m%s\033[0m\n' 'Acadia-Hardware'
