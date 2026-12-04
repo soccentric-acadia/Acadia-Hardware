@@ -7,6 +7,8 @@
 
 .PHONY: version build clean help
 
+.DEFAULT_GOAL := help
+
 version: ## Print the project version (CONV-004)
 	@echo "$$(cat VERSION)"
 
